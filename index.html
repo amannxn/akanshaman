@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060716">
+<title>Our 2026 · Aman &amp; Akansha</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="stars" aria-hidden="true"></canvas><div id="bar"></div>
+<header><p class="hand">Aman &amp; Akansha</p><h1>2026</h1><p class="sub">the year of our happy accident</p><button class="pill" id="open">Relive it</button></header>
+<main>
+<div id="story"></div>
+<section id="stills" class="reveal"><h2>Little frames</h2><div class="marquee"><div id="strip"></div></div></section>
+<section id="letter" class="reveal"><h2>A letter for you</h2>
+<button id="envelope" aria-expanded="false"><span class="flap"></span><span class="seal">A</span><span class="to">Akansha</span></button>
+<article id="paper" hidden></article></section>
+<section id="sky"><div class="moon reveal"></div>
+<div class="reveal"><h2 id="final">I LOVE YOU, AKANSHA.</h2><p>Out of all the places in this universe, I’m glad I found you.</p></div>
+<div class="scene">
+<svg id="couple" viewBox="0 0 360 300" role="img" aria-label="Aman and Akansha sitting together, watching the moon">
+<path fill="#0b0b18" d="M0 262Q90 232 180 244T360 250V300H0Z"/>
+<g class="breathe">
+<path fill="#7f9bbd" d="M180 214h86q30 20 22 38H172Z"/>
+<path fill="#e9ebf4" d="M188 222q-6-66 20-82 22-10 44 0 28 18 20 82Z"/>
+<path fill="#d9a178" d="M219 118h22v26q-11 8-22 0Z"/>
+<g class="his"><circle cx="230" cy="102" r="28" fill="#17131a"/><g fill="#17131a"><circle cx="208" cy="90" r="13"/><circle cx="222" cy="77" r="14"/><circle cx="242" cy="78" r="14"/><circle cx="254" cy="93" r="12"/><circle cx="205" cy="107" r="10"/><circle cx="254" cy="110" r="10"/></g></g>
+</g>
+<g class="lean">
+<path fill="#7f9bbd" d="M92 214h86q16 22 6 38H78q-8-20 14-38Z"/>
+<path fill="#eabbbb" d="M100 222q-6-60 18-78 20-10 40 0 26 16 18 78Z"/>
+<path fill="#151118" d="M138 78c34 0 40 34 38 58s18 40 6 66q-14-4-16-14-4 22-26 22t-28-18q-6 14-24 12 10-22 6-44s4-82 44-82Z"/>
+<path fill="none" stroke="#f4f1ea" stroke-width="7" d="M108 112q2-40 31-40t32 38"/><circle cx="107" cy="115" r="12" fill="#f4f1ea"/><circle cx="172" cy="113" r="12" fill="#f4f1ea"/>
+</g>
+<path class="breathe" fill="none" stroke="#e9ebf4" stroke-width="17" stroke-linecap="round" d="M256 168q-18 50-64 42t-68-8"/>
+</svg>
+<div id="dance" hidden><img src="assets/images/bitmoji/akansha.png" alt="Akansha dancing"><img src="assets/images/bitmoji/aman.png" alt="Aman dancing"></div>
+</div>
+<button class="pill" id="stay">Stay a little longer</button></section>
+</main>
+<dialog id="viewer"><button class="pill" id="close">Close</button><div id="stage"></div></dialog>
+<script src="letter.js"></script><script src="script.js"></script></body></html>
