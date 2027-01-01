@@ -12,7 +12,7 @@ const STORY = [
   [6, 'The same ride, slower', 'I swear to god you look like a movie babe.'],
   [1, 'The day I proposed', 'IK I HAVENT GOT YOU PROPOSAL DONE YET , BUT YEAH ANYWAYS'],
   [2, 'Mirror, mirror', 'I WISH I COULD TAKE MY EYES OFF YOU FOR A SECOND BUT FAILED MISERABLY '],
-  [3, 'Fit check in CP', 'AYE IT MY BABEY IS SHOWING YOU TS SITE , still NOOO DON LOOK.'],
+  [3, 'Fit check in CP', 'AYE IF MY BABEY IS SHOWING YOU TS SITE , still NOOO DON LOOK.'],
   ['Everything after'],
   [8, 'Our shadows', 'Long after our dates, one random day, I recorded our shadows.'],
   [12, 'Just one more', 'You were staying at my home and I kept kissing you. You were a lil pissed. It was so cute.'],
